@@ -1,0 +1,13 @@
+[project]
+name = "flow"
+version = "1.0.0"
+description = "Flow — a tkinter todo app with login, calendar view and tray"
+requires-python = ">=3.9"
+dependencies = ["pystray>=0.19", "Pillow>=10"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["flow"]

@@ -1,3 +1,10 @@
-*.exe
-dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
 build/
+dist/
+*.spec
+users.json
+app_config.json
+_smoke.py
